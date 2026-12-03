@@ -88,62 +88,9 @@ The best-performing model is selected based on evaluation metrics.
 - **Tip Prediction:** Predict tip amount using customer inputs.
 - **Bulk Prediction:** Predict tip amounts for multiple records (if implemented).
 
-## 📁 Project Structure
-
-```text
-Tip-Prediction-ML-Project/
-│
-├── tips.csv
-├── train_model.py
-├── app.py
-├── best_model.pkl
-├── model_info.json
-├── model_comparison.csv
-├── requirements.txt
-└── README.md
-```
-
-## 📦 Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/jeevankhevalkar-collab/Tip-Prediction-ML-Project.git
-```
-
-Move into the project directory:
-
-```bash
-cd Tip-Prediction-ML-Project
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-## ▶️ Run the Project
-
-Train the model:
-
-```bash
-python train_model.py
-```
-
-Run the Streamlit application:
-
-```bash
-streamlit run app.py
-```
-
 ## 🎯 Output
 
 The application predicts the estimated tip amount based on the provided restaurant billing and customer information.
-
-## 🔗 GitHub Repository
-
-[Tip-Prediction-ML-Project](https://github.com/jeevankhevalkar-collab/Tip-Prediction-ML-Project)
 
 ## 👨‍💻 Author
 
